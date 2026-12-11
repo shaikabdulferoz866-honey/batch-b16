@@ -62,8 +62,9 @@ class Settings(BaseSettings):
 
     database_url: str = "sqlite:///./data/newspulse.db"
 
-    embedding_provider: str = "auto"  # auto | sentence | hash
+    embedding_provider: str = "auto"  # auto | sentence | fastembed | hash
     embedding_model: str = "sentence-transformers/all-MiniLM-L6-V2"
+    fastembed_model: str = "BAAI/bge-small-en-v1.5"
     embedding_dim: int = 384
 
     top_k: int = 5
