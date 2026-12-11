@@ -41,7 +41,9 @@ Set `DATABASE_URL=postgresql+psycopg://newspulse:newspulse@localhost:5432/newspu
 See `.env.example`. Important settings:
 
 - `EMBEDDING_PROVIDER=auto|sentence|hash` — `auto` uses Sentence-BERT when available and falls back to a deterministic hash embedder for offline demos.
+- `LLM_PROVIDER` — `auto`, `openai`, `gemini`, or `mock`. `auto` prefers Gemini when `GEMINI_API_KEY`/`GEMINI_API_KEYS` are set.
 - `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` — OpenAI-compatible LLM settings. Ollama works with `LLM_BASE_URL=http://localhost:11434/v1`.
+- `GEMINI_API_KEY`, `GEMINI_API_KEYS`, `GEMINI_MODEL`, `GEMINI_BASE_URL` — Google Gemini settings. `GEMINI_API_KEYS` accepts comma-separated keys for rotation; `AQ.*` auth keys are supported.
 - `NEWSAPI_KEY` — enables NewsAPI ingestion.
 - `ENABLE_SCHEDULER`, `INGEST_INTERVAL_MINUTES`, `INGEST_ON_STARTUP` — control periodic ingestion.
 
