@@ -26,6 +26,12 @@ python scripts/run_api.py
 python scripts/run_ui.py
 ```
 
+Or start both services together:
+
+```powershell
+python scripts/start_all.py
+```
+
 Open the Streamlit dashboard at `http://localhost:8501` and the API docs at `http://localhost:8000/docs`.
 
 For a Postgres/pgvector deployment:
@@ -35,6 +41,29 @@ docker compose up --build
 ```
 
 Set `DATABASE_URL=postgresql+psycopg://newspulse:newspulse@localhost:5432/newspulse` in `.env` when running locally against Compose.
+
+## Deployment
+
+The API is a standard ASGI app and the UI is a standard Streamlit app, so both can be hosted on common platforms.
+
+**Hugging Face Spaces (Docker SDK)** — recommended all-in-one option:
+
+1. Create a new Space from this repo with SDK = **Docker**.
+2. Set Space secrets/env vars: `GEMINI_API_KEYS` (comma-separated), `DATABASE_URL` (optional; defaults to SQLite inside the container), `EMBEDDING_PROVIDER=fastembed`, `ENABLE_SCHEDULER=true`.
+3. The included `Dockerfile` serves the API on `$PORT` (Spaces injects `PORT=7860`). Expose the Streamlit UI on a second port or run `streamlit run frontend/app.py --server.port 8501` alongside the API in a custom `entrypoint.sh` if your plan allows multiple ports.
+
+**Streamlit Community Cloud (UI only)** — deploy `frontend/app.py` directly, then set the `NEWS_PULSE_API_URL` secret to your hosted API URL and deploy the API separately (Render, Railway, Fly.io, or a VPS). The Dockerfile works on Render/Fly/Railway as-is since it honors `$PORT`.
+
+**VPS / any Linux host**:
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env   # fill in keys
+python scripts/seed.py
+uvicorn app.main:app --host 0.0.0.0 --port 8000   # PYTHONPATH=backend
+streamlit run frontend/app.py --server.port 8501 --server.address 0.0.0.0
+```
 
 ## Configuration
 
