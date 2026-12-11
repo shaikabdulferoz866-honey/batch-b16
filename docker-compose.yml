@@ -1,0 +1,51 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: newspulse
+      POSTGRES_PASSWORD: newspulse
+      POSTGRES_DB: newspulse
+    ports:
+      - "5432:5432"
+    volumes:
+      - newspulse_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U newspulse -d newspulse"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://newspulse:newspulse@db:5432/newspulse
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-auto}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      NEWSAPI_KEY: ${NEWSAPI_KEY:-}
+      ENABLE_SCHEDULER: "true"
+      INGEST_INTERVAL_MINUTES: ${INGEST_INTERVAL_MINUTES:-60}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+
+  ui:
+    image: python:3.12-slim
+    working_dir: /app
+    command: sh -c "pip install -r requirements.txt && streamlit run frontend/app.py --server.port 8501 --server.address 0.0.0.0"
+    depends_on:
+      - api
+    environment:
+      NEWS_PULSE_API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+
+volumes:
+  newspulse_pgdata:

@@ -1,0 +1,53 @@
+{
+  "queries": [
+    {
+      "query": "How much did AI coding assistants reduce debugging time?",
+      "sector": "technology",
+      "relevant_keywords": ["debugging", "35%", "coding assistants"],
+      "verification_title": "AI coding assistants cut debugging",
+      "expected_verification_status": "verified"
+    },
+    {
+      "query": "What happened to AI startup funding this quarter?",
+      "sector": "technology",
+      "relevant_keywords": ["startup", "funding", "18%"],
+      "verification_title": "AI startup funding falls",
+      "expected_verification_status": "needs_verification"
+    },
+    {
+      "query": "Is it true that AI will replace 90% of software jobs by 2027?",
+      "sector": "technology",
+      "relevant_keywords": ["90%", "software jobs", "2027"],
+      "verification_title": "AI will replace 90%",
+      "expected_verification_status": "contradicted"
+    },
+    {
+      "query": "What did the central bank decide about interest rates?",
+      "sector": "business",
+      "relevant_keywords": ["central bank", "interest rate", "inflation"],
+      "verification_title": "Central bank holds interest",
+      "expected_verification_status": "verified"
+    },
+    {
+      "query": "What did the new migraine drug trial find?",
+      "sector": "health",
+      "relevant_keywords": ["migraine", "40%", "trial"],
+      "verification_title": "migraine drug reduces attack frequency",
+      "expected_verification_status": "needs_verification"
+    },
+    {
+      "query": "What did Parliament pass on climate policy?",
+      "sector": "politics",
+      "relevant_keywords": ["climate bill", "emissions", "parliament"],
+      "verification_title": "Parliament passes landmark climate",
+      "expected_verification_status": "verified"
+    },
+    {
+      "query": "How much did global renewable energy capacity grow?",
+      "sector": "environment",
+      "relevant_keywords": ["renewable", "25%", "capacity"],
+      "verification_title": "renewable energy capacity",
+      "expected_verification_status": "needs_verification"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "title": "AI coding assistants cut debugging time by 35% in new benchmark",
+    "url": "https://reuters.com/technology/ai-debugging-benchmark-2026",
+    "source": "reuters.com",
+    "published_at": "2026-12-10T09:00:00Z",
+    "summary": "A benchmark found AI coding assistants reduced debugging time by 35% across software projects.",
+    "raw_text": "A new benchmark found that AI coding assistants reduced debugging time by 35% across 120 software projects. The study measured tasks in Python and Java repositories. Researchers said the result applies to routine debugging workflows and code review preparation."
+  },
+  {
+    "title": "Study confirms AI assistants speed up routine software debugging",
+    "url": "https://bbc.com/news/technology/ai-debugging-confirmation",
+    "source": "bbc.com",
+    "published_at": "2026-12-10T12:30:00Z",
+    "summary": "An independent review found AI coding assistants cut debugging time by roughly one-third.",
+    "raw_text": "An independent review of the new benchmark found that AI coding assistants cut debugging time by roughly one-third in routine software tasks. The findings were presented at a software engineering workshop and used the same repository sample."
+  },
+  {
+    "title": "AI startup funding falls 18% as investors turn cautious",
+    "url": "https://techcrunch.com/2026/12/ai-startup-funding-falls",
+    "source": "techcrunch.com",
+    "published_at": "2026-12-09T08:15:00Z",
+    "summary": "Venture funding for AI startups fell 18% in the third quarter.",
+    "raw_text": "Venture funding for AI startups fell 18% in the third quarter, according to a market tracker. Investors cited higher interest rates, longer enterprise sales cycles, and concerns about computing costs."
+  },
+  {
+    "title": "AI will replace 90% of software jobs by 2027, viral post claims",
+    "url": "https://unknownblog.com/ai-jobs-90-percent-2027",
+    "source": "unknownblog.com",
+    "published_at": "2026-12-08T18:00:00Z",
+    "summary": "A viral post claims AI will replace 90% of software jobs by 2027.",
+    "raw_text": "A widely shared post claims that AI will replace 90% of software jobs by 2027. The post does not cite a peer-reviewed study and repeats a prediction that has circulated for several years."
+  },
+  {
+    "title": "Economists find no evidence for claim that AI will replace 90% of software jobs",
+    "url": "https://reuters.com/world/economists-ai-jobs-claim-2026",
+    "source": "reuters.com",
+    "published_at": "2026-12-09T11:45:00Z",
+    "summary": "Economists said there is no evidence behind the 90% software job replacement prediction.",
+    "raw_text": "Economists said there is no evidence that AI will replace 90% of software jobs by 2027. They pointed to historical automation predictions that overestimated job losses and noted that software employment has continued to grow."
+  },
+  {
+    "title": "Central bank holds interest rates steady as inflation cools",
+    "url": "https://reuters.com/markets/central-bank-rates-2026",
+    "source": "reuters.com",
+    "published_at": "2026-12-10T14:00:00Z",
+    "summary": "The central bank held rates steady while inflation cools toward target.",
+    "raw_text": "The central bank held its benchmark interest rate steady on Wednesday. Policymakers said inflation is cooling but remains above target, and they want more evidence before changing policy."
+  },
+  {
+    "title": "Central bank keeps rates unchanged amid cautious economic outlook",
+    "url": "https://apnews.com/article/central-bank-rates-unchanged",
+    "source": "apnews.com",
+    "published_at": "2026-12-10T16:20:00Z",
+    "summary": "The central bank left rates unchanged for a third consecutive meeting.",
+    "raw_text": "The central bank left rates unchanged for a third consecutive meeting. Officials signaled they want more evidence that inflation is durably returning to target before considering cuts."
+  },
+  {
+    "title": "Graph neural networks improve protein folding predictions by 12%",
+    "url": "https://arxiv.org/abs/2612.00123",
+    "source": "arxiv.org",
+    "published_at": "2026-12-09T07:00:00Z",
+    "summary": "A new graph neural network improves protein folding prediction accuracy.",
+    "raw_text": "We present a graph neural network architecture that improves protein folding prediction accuracy by 12% on CASP benchmarks. The model uses attention over residue contacts and was evaluated on 800 protein domains."
+  },
+  {
+    "title": "New trial finds migraine drug reduces attack frequency by 40%",
+    "url": "https://nature.com/articles/migraine-drug-trial-2026",
+    "source": "nature.com",
+    "published_at": "2026-12-08T10:00:00Z",
+    "summary": "Patients taking the new migraine drug reported 40% fewer attacks.",
+    "raw_text": "In a randomized trial, patients taking the new migraine drug reported 40% fewer attacks over 12 weeks. Side effects were mostly mild, and researchers called for longer follow-up studies."
+  },
+  {
+    "title": "Parliament passes landmark climate bill after late-night vote",
+    "url": "https://bbc.com/news/politics/climate-bill-passes",
+    "source": "bbc.com",
+    "published_at": "2026-12-07T23:30:00Z",
+    "summary": "Parliament passed a climate bill with binding emissions targets.",
+    "raw_text": "Parliament passed a landmark climate bill early Thursday. The legislation sets binding emissions targets for 2030 and 2040 and creates a fund for clean energy projects."
+  },
+  {
+    "title": "Climate bill becomes law after final parliamentary approval",
+    "url": "https://reuters.com/world/climate-bill-law-2026",
+    "source": "reuters.com",
+    "published_at": "2026-12-08T02:10:00Z",
+    "summary": "The climate bill cleared its final hurdle and is set to become law.",
+    "raw_text": "The climate bill cleared its final parliamentary hurdle and is set to become law. It includes binding emissions targets for 2030 and 2040 and funding for renewable energy deployment."
+  },
+  {
+    "title": "Global renewable energy capacity rises 25% in one year",
+    "url": "https://phys.org/news/renewable-capacity-2026",
+    "source": "phys.org",
+    "published_at": "2026-12-06T09:45:00Z",
+    "summary": "Renewable energy capacity grew 25% globally over the past year.",
+    "raw_text": "Global renewable energy capacity rose 25% over the past year, according to industry data. Solar and wind accounted for most of the new capacity, while battery storage installations also increased."
+  },
+  {
+    "title": "Universities report record enrollment in AI courses",
+    "url": "https://nytimes.com/2026/12/ai-course-enrollment-record",
+    "source": "nytimes.com",
+    "published_at": "2026-12-05T13:00:00Z",
+    "summary": "Universities reported record enrollment in artificial intelligence courses.",
+    "raw_text": "Universities reported record enrollment in artificial intelligence courses this fall. Departments said demand from employers and students drove the increase, and many added new sections to meet demand."
+  },
+  {
+    "title": "National cricket team wins championship in dramatic final",
+    "url": "https://bbc.com/sport/cricket/championship-final-2026",
+    "source": "bbc.com",
+    "published_at": "2026-12-04T18:30:00Z",
+    "summary": "The national cricket team won the championship in a dramatic final.",
+    "raw_text": "The national cricket team won the championship in a dramatic final at the weekend. A last-over boundary sealed the victory, and players described the match as the most memorable of their careers."
+  },
+  {
+    "title": "Streaming service renews hit science-fiction series for third season",
+    "url": "https://variety.com/2026/tv/science-fiction-series-renewed",
+    "source": "variety.com",
+    "published_at": "2026-12-03T11:00:00Z",
+    "summary": "A popular science-fiction series was renewed for a third season.",
+    "raw_text": "The streaming service renewed its hit science-fiction series for a third season. The showrunner said the new season will continue the story's exploration of artificial intelligence and society."
+  }
+]
